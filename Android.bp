@@ -445,4 +445,5 @@ cc_binary {
         "mcp251xfd/mcp251xfd-regmap.c",
     ],
     local_include_dirs: ["mcp251xfd"],
+    cflags: ["-Wno-gnu-pointer-arith"],
 }
